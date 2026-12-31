@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My daily ibadah</title>
+<meta name="description" content="Daily checklist, tasbih counter, surahs and one Quran page a day.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="fonts.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Ibadah">
+<meta name="theme-color" content="#00737d">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#06222a);--ink:light-dark(#0c2b33,#e6f4f3);--soft:light-dark(#4b6469,#a3c0c2);--tile:light-dark(#00737d,#004d57);--pale:light-dark(#dff3f1,#0d343d);--line:light-dark(#b9d9d7,#24505a);--red:light-dark(#c2331f,#ff8a70);--onred:light-dark(#fff,#2b0a04);--key:light-dark(#00656e,#6fd6d3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi","Nunito Sans",sans-serif;line-height:1.1;margin:0}h2{font-size:26px}h3{font-size:19px}p{margin:0}
+button,input,textarea,select{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);font-weight:600;cursor:pointer;touch-action:manipulation}
+button.main{background:var(--red);border-color:var(--red);color:var(--onred);font-weight:800}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+input,textarea,select{width:100%;min-height:44px;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg)}
+.in{max-width:1040px;margin:auto;padding:0 max(16px,env(safe-area-inset-right,0px))}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.push{margin-inline-start:auto}
+.ar{font-family:"Amiri Quran","Scheherazade New",serif;direction:rtl}
+.soft{color:var(--soft)}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--tile);color:#fff;padding:22px 0 20px;position:relative;overflow:hidden}
+header>svg{position:absolute;inset:0;width:100%;height:100%;opacity:.16}
+header .in{position:relative}h1{font-size:clamp(30px,6vw,42px)}
+#sub{margin-top:4px}#week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:16px}
+#week button{padding:6px 0;border:0;background:#ffffff26;color:#fff;display:grid;justify-items:center;gap:3px;font-size:14px;line-height:1.2}
+#week button[aria-pressed=true]{background:#fff;color:#00545c}
+#week svg{width:34px;height:34px}#save{font-size:14px;margin-top:10px;min-height:21px}
+main.in{padding-top:24px;padding-bottom:110px}h1,h2,h3{word-spacing:.12em}
+#tabs{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1.5px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+#tabs .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+#tabs button{border:0;border-radius:0;padding:8px 2px 9px;display:grid;justify-items:center;gap:2px;font-size:14px;color:var(--soft)}
+#tabs button[aria-current=page]{color:var(--red);box-shadow:inset 0 3px var(--red)}#tabs svg{width:24px;height:24px}
+</style>
+<header>
+<svg aria-hidden="true"><defs><pattern id="g" width="72" height="72" patternUnits="userSpaceOnUse"><g fill="none" stroke="#fff" stroke-width="2.5"><path d="M18 18h36v36H18zM36 10.500 61.500 36 36 61.500 10.500 36z"/><path d="M36 0v10.500M36 61.500V72M0 36h10.500M61.500 36H72"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#g)"/></svg>
+<div class="in"><h1>My daily ibadah</h1><p id="sub"></p><div id="week"></div><p id="save" role="status"></p></div>
+</header>
+<main class="in">
+<style>
+.list{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));column-gap:28px}
+.list li{display:flex;align-items:center;gap:6px;border-bottom:1.5px solid var(--line);min-height:60px}
+.tick{flex:1;border:0;background:none;display:flex;align-items:center;gap:12px;text-align:start;padding:8px 0;font-size:17px;overflow-wrap:anywhere}
+.tick svg{width:36px;height:36px;flex:none}.tick small{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+.only{flex:none}.x{padding:0;width:44px;border:0;background:none;color:var(--red);flex:none;display:grid;place-items:center}.x svg{width:22px;height:22px}.list li:has(.ic){flex-wrap:wrap;justify-content:flex-end}.list li:has(.ic) .tick:not(.only){flex:1 1 220px}.pgs{border-top:1.5px solid var(--key);margin-top:26px;padding-top:8px;color:var(--key);font-weight:600;scroll-margin-top:10px}
+.done .name{color:var(--soft);text-decoration:line-through}
+.ic{padding:0;width:44px;border:0;background:none;color:var(--key);flex:none;font-size:14px}
+.empty{background:var(--pale);border-radius:16px;padding:20px;margin-top:18px}.empty .row{margin-top:14px}
+</style>
+<section id="v-today" hidden></section>
+<style>
+#stage{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;align-items:center}
+#dua{text-align:center}#dua .ar{font-size:clamp(28px,6vw,40px);line-height:2}#dua b{font-size:19px;display:block}
+#ring{position:relative;width:min(100%,340px);margin:auto;aspect-ratio:1/1.14}
+#ring svg{position:absolute;inset:0;width:100%;height:100%}
+#tap{position:absolute;left:14%;top:12.300%;width:72%;height:63.200%;border-radius:50%;border:0;background:var(--tile);color:#fff;padding:0;display:grid;place-content:center;user-select:none;-webkit-user-select:none}
+#tap:active{filter:brightness(1.12)}#tap strong{font:700 68px/1 "Reem Kufi",sans-serif}#tap.fin{background:var(--red);color:var(--onred)}
+.q{list-style:none;padding:0;margin:14px 0 0}.q li{border-bottom:1.5px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:6px 0}
+.q .pick{flex:1 1 200px;border:0;text-align:start;padding:8px 10px;background:none}.q li.now{background:var(--pale);border-radius:12px}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--key)}
+.q small{color:var(--soft);font-size:14px;font-weight:400}
+</style>
+<section id="v-tasbih" hidden></section>
+<style>
+#note{background:var(--pale);border-radius:14px;padding:14px 16px;margin:14px 0}
+.opts{margin:12px 0;gap:8px}.opts label{font-size:14px;color:var(--soft);flex:1 1 130px}.opts select{color:var(--ink)}
+.sura{background:var(--tile);color:#fff;border-radius:12px;padding:10px 18px;margin:22px 0 6px;display:flex;justify-content:space-between;align-items:center;gap:12px}.sura .ar{font-size:26px;line-height:1.9}
+.bis{text-align:center;font-size:28px;line-height:2.200}
+.aya{border-bottom:1.5px solid var(--line);padding:12px 0 16px}.aya .ar{line-height:2.350;text-align:start}
+.aya .m{font-size:17px;max-width:70ch}.aya .ur{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;line-height:2.300;font-size:18px;margin-top:6px}
+.num{color:var(--red);font-size:.8em}
+#foot{margin-top:22px}
+</style>
+<section id="v-quran" hidden></section>
+<section id="v-read" hidden></section>
+<style>
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:18px;margin:18px 0 28px}.stats b{font:700 40px/1 "Reem Kufi",sans-serif;display:block;color:var(--key)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:12px 0 30px;text-align:center;font-size:14px}
+.cal button{padding:0;border:0;min-height:48px;background:var(--pale)}.cal button.full{background:var(--red);color:var(--onred)}.cal button.now{outline:2px solid var(--key)}
+.per{display:grid;gap:14px;margin-top:14px}.per div:first-child{display:flex;justify-content:space-between;gap:12px}
+</style>
+<section id="v-progress" hidden></section>
+</main>
+<nav id="tabs" aria-label="Sections"><div class="in">
+<button data-a="tab" data-v="today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l2 2 3-4M4 15l2 2 3-4M13 6h8M13 15h8"/></svg>Today</button>
+<button data-a="tab" data-v="tasbih"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="7" stroke-dasharray="3 2"/><path d="M12 16v6M9 22h6"/></svg>Tasbih</button>
+<button data-a="tab" data-v="quran"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/></svg>Quran</button>
+<button data-a="tab" data-v="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4M8 15l3 2 5-4"/></svg>Progress</button>
+</div></nav>
+<style>
+dialog{border:0;border-radius:18px;padding:22px;width:min(94vw,520px);max-height:88vh;overflow:auto;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#001a20b0}
+dialog form{display:grid;gap:14px;margin-top:14px}dialog label{font-weight:600}dialog .row label{display:flex;gap:8px;align-items:center;min-height:44px}dialog input[type=radio]{width:20px;min-height:20px;accent-color:var(--red)}
+#toast{position:fixed;left:50%;bottom:88px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 10px 8px 18px;display:flex;align-items:center;gap:12px;z-index:9;width:max-content;max-width:92vw}#toast button{background:none;border:0;text-decoration:underline}
+</style>
+<dialog id="d-task" aria-labelledby="t-h"><h2 id="t-h">Add tasks</h2><form id="f-task">
+<label><span id="t-l">One task per line. You can paste your whole list.</span><textarea id="t-text" rows="7"></textarea></label>
+<div class="row" id="t-when"><label><input type="radio" name="when" id="t-daily" checked>Every day</label><label><input type="radio" name="when" id="t-once">Only this day</label></div>
+<div class="row"><button class="main">Save</button><button type="button" data-a="close">Cancel</button></div></form></dialog>
+<dialog id="d-dua" aria-labelledby="u-h"><h2 id="u-h">Add a dua</h2><form id="f-dua">
+<label id="u-pl">Choose a dua, or write your own below<select id="u-preset"></select></label>
+<label>Name<input id="u-name" required maxlength="160" placeholder="Astaghfirullah"></label>
+<label>Arabic<textarea id="u-ar" class="ar" rows="2"></textarea></label>
+<label>Meaning<input id="u-mean" maxlength="400"></label>
+<label>How many times<input id="u-target" type="number" inputmode="numeric" min="1" max="100000" required value="100"></label>
+<div class="row"><button class="main">Save</button><button type="button" data-a="close">Cancel</button></div></form></dialog>
+<input id="file" type="file" accept=".json,application/json" hidden>
+<div id="toast" role="status" hidden></div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const pad=n=>String(n).padStart(2,'0'),ds=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const toD=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},today=()=>ds(new Date());
+const plus=(s,n)=>{const d=toD(s);d.setDate(d.getDate()+n);return ds(d)};
+const fmt=(s,o)=>toD(s).toLocaleDateString('en-GB',o),long={weekday:'long',day:'numeric',month:'long'};
+const num=n=>Number(n||0).toLocaleString('en-IN');
+const DUAS=[
+['Astaghfirullah','أَسْتَغْفِرُ اللَّهَ','I seek forgiveness from Allah',500],
+['SubhanAllahi wa bihamdihi','سُبْحَانَ اللَّهِ وَبِحَمْدِهِ','Glory be to Allah, and praise be to Him',100],
+['La ilaha illallah','لَا إِلَٰهَ إِلَّا اللَّهُ','There is no god but Allah',100],
+['Allahumma salli ala Muhammad wa ala ali Muhammad','اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ','O Allah, send blessings upon Muhammad and the family of Muhammad',100],
+['SubhanAllah','سُبْحَانَ اللَّهِ','Glory be to Allah',33],
+['Alhamdulillah','الْحَمْدُ لِلَّهِ','All praise is for Allah',33],
+['Allahu Akbar','اللَّهُ أَكْبَرُ','Allah is the Greatest',34],
+['Astaghfirullah al-Azeem wa atubu ilayh','أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ وَأَتُوبُ إِلَيْهِ','I seek forgiveness from Allah the Almighty and turn to Him in repentance',100],
+['SubhanAllahi wa bihamdihi, SubhanAllahil Azeem','سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ','Glory be to Allah and praise be to Him; glory be to Allah the Almighty',100],
+['La hawla wa la quwwata illa billah','لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ','There is no power and no strength except with Allah',100],
+['Hasbunallahu wa ni’mal wakeel','حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ','Allah is enough for us, and the best to rely on (Quran 3:173)',100],
+['Dua of Yunus: La ilaha illa anta subhanaka inni kuntu minaz zalimeen','لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ','There is no god but You; glory be to You, I was among the wrongdoers (Quran 21:87)',100],
+['Rabbi zidni ilma','رَبِّ زِدْنِي عِلْمًا','My Lord, increase me in knowledge (Quran 20:114)',33],
+['Rabbighfir li','رَبِّ اغْفِرْ لِي','My Lord, forgive me',100],
+['Allahumma ajirni minan naar','اللَّهُمَّ أَجِرْنِي مِنَ النَّارِ','O Allah, protect me from the Fire',7],
+['Ya Hayyu Ya Qayyum, bi rahmatika astagheeth','يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ','O Ever-Living, O Sustainer, by Your mercy I seek help',40],
+['Rabbana atina fid dunya hasanah','رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ','Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire (Quran 2:201)',33]];
+// Starting tasbih queue and readings: shown until edited, never saved by themselves.
+const START=[['Astaghfirullah',500],
+['Rabbi inni lima anzalta ilayya min khayrin faqeer',100,'رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ','My Lord, I am in need of whatever good You send down to me (Quran 28:24)'],
+['La ilaha illa anta subhanaka inni kuntu minaz zalimeen',100,DUAS[11][1],DUAS[11][2]],
+['Hasbunallahu wa ni’mal wakeel',100],
+['Ya Mujeebu',100,'يَا مُجِيبُ','O One who answers'],
+['Ya Lateefu',100,'يَا لَطِيفُ','O Most Gentle and Kind'],
+['Allahumma salli ala sayyidina Muhammadin abdika wa rasulika, an-nabiyyil ummiyyi, wa ala alihi wa sahbihi wa sallim',200,'اللَّهُمَّ صَلِّ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ عَبْدِكَ وَرَسُولِكَ النَّبِيِّ الْأُمِّيِّ وَعَلَىٰ آلِهِ وَصَحْبِهِ وَسَلِّمْ','O Allah, send blessings and peace upon our master Muhammad, Your servant and messenger, the unlettered Prophet, and upon his family and companions'],
+['La ilaha illallah',200]];
+const DEF={};START.forEach(([name,target,ar,mean],i)=>{const d=DUAS.find(x=>x[0]===name);DEF['tas-day'+i]={kind:'tas',name,ar:ar||d[1],mean:mean||d[2],target,order:i,u:0}});
+const RD={hizb:{name:'Hizbul Bahr',sub:'Arabic, reading help and meaning'},rahman:{name:'Surah Ar-Rahman',s:55,p:[531,534]},baqarah:{name:'Surah Al-Baqarah, one page daily',s:2,p:[2,49],daily:1},waqia:{name:'Surah Al-Waqiah',s:56,p:[534,537]},mulk:{name:'Surah Al-Mulk',s:67,p:[562,564]}};
+const DEFT={};Object.keys(RD).forEach((k,i)=>DEFT['task-read-'+k]={kind:'task',name:RD[k].name,read:k,order:10+i,from:'2026-12-31',u:0});
+
+/* ---- saved data: one small record per item, newest edit wins ---- */
+const K='ibadah-v1';let S={},db=null,uid='',ready=false,pend=new Set,busy=false,timer=0,state='';
+try{S=JSON.parse(localStorage.getItem(K)||'{}')}catch{}
+const local=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}};
+const say=t=>{state=t;$('save').textContent=t};
+const put=(id,doc)=>{S[id]={...doc,u:Date.now()};local();pend.add(id);later()};
+const later=(ms=700)=>{if(!timer)timer=setTimeout(flush,ms)};
+async function flush(){timer=0;if(!db||!ready||busy||!pend.size)return;busy=true;let ok=true;
+  for(const id of[...pend]){pend.delete(id);try{await db.doc(`data/users/${uid}/${id}`).set(JSON.parse(JSON.stringify(S[id])))}catch(e){pend.add(id);ok=false;break}}
+  busy=false;say(ok?'Saved to your account':'Saved on this device. Trying your account again.');if(pend.size)later(ok?700:6000)}
+function merge(id,r){const l=S[id];if(!l){S[id]=r;return true}
+  if(r.kind==='day'&&l.kind==='day'){const e={...r.e};let up=false,down=false;
+    for(const k in l.e)if(!e[k]||l.e[k][1]>e[k][1]){e[k]=l.e[k];up=true}
+    for(const k in r.e)if(!l.e[k]||r.e[k][1]>l.e[k][1])down=true;
+    if(up)pend.add(id);if(down||up)S[id]={kind:'day',e,u:Math.max(l.u,r.u)};return down}
+  if(r.u>l.u){S[id]=r;return true}if(l.u>r.u)pend.add(id);return false}
+async function connect(){
+  const slow=setTimeout(()=>{if(!ready){ready=true;say('Saved on this device');render()}},10000);
+  const none=()=>{clearTimeout(slow);ready=true;say('Saved on this phone');render()};
+  try{const[d,u]=await Promise.all([window.claude?.use('db'),window.claude?.use('user')]);uid=u&&await u.id();if(!d||!uid)return none();
+    try{const o=localStorage.getItem(K+'-id');if(o&&o!==uid){S={};pend.clear()}localStorage.setItem(K+'-id',uid)}catch{}
+    db=d;let first=true;
+    db.collection('data/users/'+uid).onSnapshot(s=>{let ch=false;const seen=new Set;
+      s.docs.forEach(x=>{seen.add(x.id);if(merge(x.id,JSON.parse(JSON.stringify(x.data()))))ch=true});
+      if(!s.metadata?.fromCache){if(first){first=false;for(const id in S)if(!seen.has(id))pend.add(id);clearTimeout(slow);ready=true;ch=true;say('Saved to your account')}}
+      local();if(pend.size)later();if(ch)render()},()=>none())}catch{none()}}
+
+/* ---- reading the records ---- */
+const byOrder=(a,b)=>a.order-b.order||(a.id<b.id?-1:1);
+const tasks=d=>Object.entries({...DEFT,...S}).filter(([,t])=>t.kind==='task'&&(t.on?t.on===d&&!t.end:t.from<=d&&(!t.end||d<t.end))).map(([id,t])=>({id,...t})).sort(byOrder);
+const queue=()=>Object.entries({...DEF,...S}).filter(([,t])=>t.kind==='tas'&&!t.gone).map(([id,t])=>({id,...t})).sort(byOrder);
+const get=(d,k)=>S['day-'+d]?.e?.[k]?.[0]||0;
+const mark=(d,k,v)=>{const id='day-'+d,o=S[id]||{e:{}};put(id,{kind:'day',e:{...o.e,[k]:[v,Date.now()]}})};
+const AUTO={tasbih:'Tasbih',quran:'Quran page'},shown=(k,d)=>{const e=S['hide-'+k]?.end;return!e||d<e};
+const tasDone=d=>d===today()?queue().length>0&&queue().every(t=>get(d,t.id)>=t.target):!!get(d,'tasbih');
+// Two page-a-day plans: the whole Quran, and Al-Baqarah on its own. A page stays until it is marked as read.
+const PL={quran:[1,604,'quran'],'plan-baqarah':[2,49,'task-read-baqarah']};
+const plan=(k='quran')=>S[k]||{next:PL[k][0],last:'',prev:'',pages:[],khatm:0};
+function readP(k){const[lo,hi,key]=PL[k],t=today(),p=plan(k),same=p.last===t,end=p.next===hi;put(k,{kind:'quran',next:end?lo:p.next+1,last:t,prev:same?p.prev:p.last,pages:[...(same?p.pages:[]),p.next],khatm:p.khatm+(end?1:0)});mark(t,key,plan(k).pages.length);return end}
+function unreadP(k){const p=plan(k),a=[...p.pages];if(p.last!==today()||!a.length)return;const x=a.pop();put(k,{...p,next:x,pages:a,last:a.length?p.last:p.prev,khatm:p.khatm-(x===PL[k][1]?1:0)});mark(today(),PL[k][2],a.length)}
+const score=d=>{const t=tasks(d),q=shown('tasbih',d)&&(d!==today()||queue().length>0),r=shown('quran',d);return{n:t.filter(x=>get(d,x.id)).length+(r&&get(d,'quran')?1:0)+(q&&tasDone(d)?1:0),of:t.length+(r?1:0)+(q?1:0)}};
+const firstDay=()=>Object.entries(S).reduce((m,[id,t])=>{const d=id.startsWith('day-')?id.slice(4):t.from||t.on;return d&&d<m?d:m},today());
+
+/* ---- view state ---- */
+let tab='today',day=today(),cur=null,edit=false,lock=false,vp=null,rp=null,month=today().slice(0,7),ed=null,lastToday=today(),opt={lang:'en',size:30},surahs=[],parts={};
+try{opt={...opt,...JSON.parse(localStorage.getItem(K+'-opt')||'{}')}}catch{}
+const star=(f,c='currentColor')=>`<svg viewBox="0 0 40 40" aria-hidden="true"><g fill="${f?'var(--key)':'none'}" stroke="var(--key)" stroke-width="2"><path d="M20 3l5 5h7v7l5 5-5 5v7h-7l-5 5-5-5H8v-7l-5-5 5-5V8h7z"/></g>${f?'<path d="M13 20l5 5 9-10" fill="none" stroke="var(--bg)" stroke-width="3.500"/>':''}</svg>`;
+const del=(id,name)=>`<button class="x" data-a="remove" data-id="${id}" aria-label="Delete ${esc(name)}" title="Delete"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></svg></button>`;
+const editBtns=(id,name,i,n)=>`<button class="ic" data-a="up" data-id="${id}" aria-label="Move ${esc(name)} up" ${i?'':'disabled'}>Up</button><button class="ic" data-a="down" data-id="${id}" aria-label="Move ${esc(name)} down" ${i<n-1?'':'disabled'}>Down</button><button class="ic" data-a="edit" data-id="${id}" aria-label="Edit ${esc(name)}">Edit</button>`;
+
+function head(){$('week').hidden=$('save').hidden=tab!=='today';const t=today(),s=score(day),fd=firstDay();
+  $('sub').textContent=(day===t?'Today, ':'')+fmt(day,long)+' · '+s.n+' of '+s.of+' done';
+  $('week').innerHTML=[6,5,4,3,2,1,0].map(i=>{const d=plus(t,-i),x=score(d),p=d<fd||!x.of?0:x.n/x.of,on=d===day,c=2*Math.PI*14;
+    return`<button data-a="day" data-d="${d}" aria-pressed="${on}" aria-label="${fmt(d,long)}, ${Math.round(p*100)}% done">${fmt(d,{weekday:'short'})}<svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="14" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="3"/><circle cx="17" cy="17" r="14" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="${p*c} ${c}" transform="rotate(-90 17 17)"/><text x="17" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">${toD(d).getDate()}</text></svg></button>`}).join('')}
+
+function vToday(){const t=tasks(day),now=day===today(),q=queue(),dn=q.filter(x=>get(day,x.id)>=x.target).length,pl=plan();
+  const auto=(k,name,sub,ok)=>`<li class="${ok?'done':''}"><button class="tick" ${now?`data-a="tab" data-v="${k}"`:'disabled'} style="opacity:1">${star(ok)}<span><span class="name">${name}</span><small>${sub}</small></span></button>${del('hide-'+k,name)}</li>`;
+  const rq=get(day,'quran');
+  $('v-today').innerHTML=`<div class="row"><h2>${now?'Today’s checklist':fmt(day,long)}</h2><span class="push row">${t.length?`<button data-a="mode">${edit?'Finish editing':'Rename or move'}</button>`:''}<button class="main" data-a="add">Add task</button></span></div>
+  ${t.some(x=>!x.read)?'':`<div class="empty"><h3>Add your other daily things</h3><p style="margin-top:6px">Paste them all at once, one per line. Or start with these:</p><div class="row"><button class="main" data-a="add">Type or paste my list</button><button data-a="five">Five daily prayers</button><button data-a="adhkar">Morning and evening adhkar</button></div></div>`}
+  <ul class="list">${t.map((x,i)=>{const ok=!!get(day,x.id);const R=RD[x.read],b=x.read==='baqarah'&&now&&plan('plan-baqarah');if(R)return`<li class="${ok?'done':''}"><button class="tick only" data-a="tick" data-id="${x.id}" aria-pressed="${ok}" aria-label="${esc(x.name)}, done">${star(ok)}</button><button class="tick" data-a="tab" data-v="read-${x.read}"><span><span class="name">${esc(x.name)}</span><small>${b?(ok&&b.last===day?`Page ${b.pages.at(-1)-1} of 48 read. Next one tomorrow.`:`Page ${b.next-1} of 48 is waiting. Tap to read.`):(R.sub||(R.daily?'One page each day':R.p[1]-R.p[0]+1+' pages'))+'. Tap to read.'}</small></span></button>${edit?editBtns(x.id,x.name,i,t.length):''}${del(x.id,x.name)}</li>`;return`<li class="${ok?'done':''}"><button class="tick" data-a="tick" data-id="${x.id}" aria-pressed="${ok}">${star(ok)}<span><span class="name">${esc(x.name)}</span>${x.on?'<small>Only this day</small>':''}</span></button>${edit?editBtns(x.id,x.name,i,t.length):''}${del(x.id,x.name)}</li>`}).join('')}
+  ${shown('tasbih',day)&&(q.length||!now)?auto('tasbih','Tasbih',now?`${dn} of ${q.length} duas finished. Ticks itself.`:tasDone(day)?'Finished':'Not finished',tasDone(day)):''}
+  ${shown('quran',day)?auto('quran','Quran page',now?(rq?`${rq} page${rq>1?'s':''} read today`:`Page ${pl.next} is waiting. Ticks itself.`):rq?`${rq} page${rq>1?'s':''} read`:'Not read',!!rq):''}</ul>${Object.keys(AUTO).filter(k=>!shown(k,day)).map(k=>`<button data-a="unhide" data-k="${k}" style="margin:16px 10px 0 0">Put back ${AUTO[k]}</button>`).join('')}`}
+
+const beads=[...Array(33)].map((_,i)=>{const a=(i+.5)/33*2*Math.PI+Math.PI/2;return[160+140*Math.cos(a),160+140*Math.sin(a)]});
+function vTasbih(){const t=today(),q=queue();if(!q.some(x=>x.id===cur))cur=(q.find(x=>get(t,x.id)<x.target)||q[0])?.id;const c=q.find(x=>x.id===cur);
+  $('v-tasbih').innerHTML=(c?`<div id="stage"><div id="dua"><p class="soft">Dua ${q.indexOf(c)+1} of ${q.length}</p><p class="ar" lang="ar">${esc(c.ar)}</p><b>${esc(c.name)}</b><p class="soft">${esc(c.mean)}</p></div>
+  <div><div id="ring"><svg viewBox="0 0 320 365" aria-hidden="true"><circle cx="160" cy="160" r="140" fill="none" stroke="var(--line)" stroke-width="2"/><path d="M160 300v22M152 322h16l5 40h-26z" fill="var(--red)" stroke="var(--red)" stroke-width="2"/>${beads.map(([x,y])=>`<circle class="b" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="11.500"/>`).join('')}</svg><button id="tap" data-a="tap"><strong id="cnt"></strong><span id="of"></span></button></div>
+  <div class="row" style="justify-content:center;margin-top:10px"><button data-a="minus">Undo one</button><button data-a="reset">Start again</button></div></div></div>`
+  :`<div class="empty"><h3>Your tasbih queue is empty</h3><p>Add a dua and how many times to read it.</p></div>`)+
+  `<div class="row" style="margin-top:34px"><h2>My tasbih queue</h2><span class="push row">${q.length?`<button data-a="mode">${edit?'Finish editing':'Edit or move'}</button>`:''}<button class="main" data-a="adddua">Add dua</button></span></div><p class="soft" style="margin-top:6px">When one is finished, the next opens. Counts start fresh each day.</p><ul class="q" id="ql"></ul>`;
+  tasUpdate()}
+function tasUpdate(){const t=today(),q=queue(),c=q.find(x=>x.id===cur);
+  if(c){const n=get(t,c.id),f=n>=c.target,k=Math.floor(n/c.target*33);$('cnt').textContent=num(n);$('of').textContent=f?'of '+num(c.target)+', finished':'of '+num(c.target);$('tap').className=f?'fin':'';$('tap').setAttribute('aria-label',`Count ${c.name}, ${n} of ${c.target}`);
+    document.querySelectorAll('.b').forEach((b,i)=>{b.setAttribute('fill',i<k?'var(--key)':'var(--pale)');b.setAttribute('stroke',i<k?'var(--key)':'var(--line)')})}
+  $('ql').innerHTML=q.map((x,i)=>{const n=get(t,x.id);return`<li class="${x.id===cur?'now':''}"><button class="pick" data-a="pick" data-id="${x.id}">${esc(x.name)} <small>${num(n)} of ${num(x.target)}${n>=x.target?', finished':''}</small><div class="bar"><i style="width:${Math.min(100,n/x.target*100)}%"></i></div></button>${edit?editBtns(x.id,x.name,i,q.length):''}${del(x.id,x.name)}</li>`}).join('')}
+function count(){if(lock)return;const t=today(),q=queue(),c=q.find(x=>x.id===cur);if(!c)return;const n=get(t,c.id);if(n>=c.target)return toast('This one is finished. Pick another from the queue.');
+  mark(t,c.id,n+1);
+  if(n+1>=c.target){try{navigator.vibrate?.([80,60,80])}catch{}const i=q.indexOf(c),nx=[...q.slice(i+1),...q.slice(0,i)].find(x=>get(t,x.id)<x.target);mark(t,'tasbih',nx?0:1);tasUpdate();head();
+    if(nx){lock=true;toast(`${c.name} finished. Next: ${nx.name}`);setTimeout(()=>{lock=false;cur=nx.id;if(tab==='tasbih')vTasbih()},1300)}else toast('All tasbih finished for today. Alhamdulillah.')}
+  else{try{navigator.vibrate?.(12)}catch{}tasUpdate()}}
+
+const arN=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const load=async f=>{const r=await fetch(f);if(!r.ok)throw 0;return r.json()};
+let whole=null;async function page(p){if(!whole){whole=load('quran.json');whole.catch(()=>whole=null)}if(!surahs.length)surahs=await load('surahs.json');return(await whole)[p-1]}
+const ayas=v=>{const o=opt,en=o.lang==='en'||o.lang==='both',ur=o.lang==='ur'||o.lang==='both';return v.map(([a,n,ar,e,u])=>{let h='';if(n===1){const x=surahs[a-1];h=`<div class="sura"><h3>${a}. ${esc(x.en)}<br><small style="font:14px 'Nunito Sans',sans-serif">${esc(x.mean)}</small></h3><span class="ar" lang="ar">${esc(x.ar)}</span></div>${a!==1&&a!==9?'<p class="ar bis" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>':''}`}
+  return h+`<div class="aya"><p class="ar" lang="ar" style="font-size:${o.size}px">${esc(ar)} <span class="num">﴿${arN(n)}﴾</span></p>${en?`<p class="m">${n}. ${esc(e)}</p>`:''}${ur?`<p class="ur" lang="ur">${esc(u)}</p>`:''}</div>`}).join('')};
+const pick=(p,lang)=>`${lang?`<label>Meaning<select id="${p}-lang"><option value="en">English</option><option value="ur">Urdu</option><option value="both">English and Urdu</option><option value="no">Arabic only</option></select></label>`:''}<label>Arabic size<select id="${p}-size"><option value="24">Small</option><option value="30">Medium</option><option value="38">Large</option><option value="48">Very large</option></select></label>`;
+let rreq=0,hizb=null;
+async function vRead(){const me=++rreq,k=tab.slice(5),R=RD[k],id='task-read-'+k,t=today(),ok=!!get(t,id),box=$('v-read'),bk='<button data-a="tab" data-v="today">Back to checklist</button>';
+  if(box.dataset.k!==k){box.dataset.k=k;box.innerHTML='<p class="soft">Opening…</p>'}
+  const fin=`<div class="row" style="margin-top:22px">${ok?'<b>Read today.</b>':''}<button class="${ok?'':'main'}" data-a="rdone" data-id="${id}">${ok?'Undo':'Mark as read today'}</button>${bk}</div>`;
+  try{
+    if(k==='hizb'){hizb=hizb||await(async()=>{const r=await fetch('hizb.json');if(!r.ok)throw 0;return r.json()})();if(me!==rreq)return;
+      box.innerHTML=`<div class="row"><h2>Hizbul Bahr</h2><span class="soft">Imam Abul Hasan ash-Shadhili</span></div><div class="row opts">${pick('r')}</div>`+hizb.map(x=>`<div class="aya"><p class="ar" lang="ar" style="font-size:${opt.size}px">${esc(x.ar)}</p>${x.x>1?`<p><b class="num" style="font-size:16px">Read ${x.x} times</b></p>`:''}<p class="m"><i>${esc(x.tr)}</i></p><p class="m soft">${esc(x.en)}</p></div>`).join('')+fin+'<p class="soft" style="font-size:14px;margin-top:18px">Arabic and reading help from hizb-ul-bahr-json, CC BY 4.0, with small spelling corrections. Wording differs slightly between printed copies, so follow the one your teacher gave you.</p>'}
+    else if(R.daily){const pl=plan('plan-baqarah'),rt=pl.last===t&&pl.pages.length,daily=rt?pl.pages.at(-1):pl.next,p=rp??daily,g=await page(p);if(me!==rreq)return;
+      const isN=p===pl.next&&!(rt&&rp===null),done=rt&&pl.pages.includes(p)&&!isN,late=!rt&&pl.last&&pl.last<plus(t,-1);
+      const note=done?`<b>Page ${p-1} is read for today.</b> Page ${pl.next-1} opens tomorrow.<div class="row" style="margin-top:10px"><button data-a="bextra">Read page ${pl.next-1} now</button><button data-a="bunread">Undo</button></div>`:isN?(late?`<b>Pending: page ${p-1}.</b> You last read on ${fmt(pl.last,long)}. This page stays until you mark it as read.`:`<b>${rt?'Extra page for today':'Today’s page'}.</b> Mark it as read at the end, and the next one opens tomorrow.`):`<b>This is not your page for today.</b><div class="row" style="margin-top:10px"><button data-a="bback">Go to today’s page</button></div>`;
+      box.innerHTML=`<div class="row"><h2>Al-Baqarah, page ${p-1} of 48</h2><span class="soft">Quran page ${p}</span></div><div class="bar"><i style="width:${(p-1)/48*100}%"></i></div><div id="note">${note}</div><div class="row opts">${pick('r',1)}</div>${ayas(g.v)}<div class="row" style="margin-top:22px"><button data-a="bgo" data-p="${p-1}" ${p>2?'':'disabled'}>Previous page</button>${isN?`<button class="main" data-a="bread" ${ready?'':'disabled'}>${ready?`Mark page ${p-1} as read`:'Loading your place…'}</button>`:''}<button data-a="bgo" data-p="${p+1}" ${p<49?'':'disabled'}>Next page</button>${bk}</div>`}
+    else{const P=[];for(let i=R.p[0];i<=R.p[1];i++)P.push(i);const G=await Promise.all(P.map(page));if(me!==rreq)return;
+      box.innerHTML=`<h2>${esc(R.name)}</h2><div class="row opts">${pick('r',1)}</div><div class="row">${P.map((p,i)=>`<button data-a="jump" data-p="${p}">Page ${i+1}</button>`).join('')}</div>`+G.map((g,i)=>`<p class="pgs" id="pg-${P[i]}">Page ${i+1} of ${P.length} <span class="soft">(Quran page ${P[i]})</span></p>${ayas(g.v.filter(v=>v[0]===R.s))}`).join('')+fin}
+    if($('r-lang'))$('r-lang').value=opt.lang;$('r-size').value=opt.size;
+  }catch{if(me===rreq)box.innerHTML='<div class="empty"><h3>This did not open</h3><p>Check your internet, then try again.</p><div class="row"><button class="main" data-a="again">Try again</button></div></div>'}}
+let req=0;
+async function vQuran(){const me=++req,t=today(),pl=plan(),readToday=pl.last===t&&pl.pages.length,daily=readToday?pl.pages.at(-1):pl.next,p=vp??daily,box=$('v-quran');
+  if(!box.childElementCount)box.innerHTML='<p class="soft">Opening the Quran page…</p>';
+  let g;try{g=await page(p)}catch{if(me===req)box.innerHTML='<div class="empty"><h3>This page did not open</h3><p>Check your internet, then try again.</p><div class="row"><button class="main" data-a="again">Try again</button></div></div>';return}
+  if(me!==req)return;
+  const yes=plus(t,-1),late=!readToday&&pl.last&&pl.last<yes;
+  const isNext=p===pl.next,done=readToday&&pl.pages.includes(p)&&!isNext;
+  const note=done?`<b>Page ${p} is read for today.</b> Page ${pl.next} opens tomorrow.<div class="row" style="margin-top:10px"><button data-a="extra">Read page ${pl.next} now</button><button data-a="unread">Undo</button></div>`
+   :isNext?(readToday?`<b>Extra page for today.</b> If you leave it unread, it will be tomorrow’s page.`:late?`<b>Pending: page ${p}.</b> You last read on ${fmt(pl.last,long)}. This page stays here until you mark it as read.`:`<b>Today’s page is ${p}.</b> Mark it as read at the end, and page ${p%604+1} opens tomorrow.`)
+   :`<b>You are looking at page ${p}.</b> Your daily page is ${daily}.<div class="row" style="margin-top:10px"><button data-a="back">Go to my daily page</button><button data-a="setpage">Make page ${p} my daily page</button></div>`;
+  const names=[...new Set(g.v.map(v=>v[0]))],o=opt,s=o.size;
+  box.innerHTML=`<div class="row"><h2>Page ${p} of 604</h2><span class="soft">Juz ${g.juz} · ${names.map(n=>esc(surahs[n-1].en)).join(', ')}</span></div><div id="note">${note}</div>
+  <div class="row opts"><label>Meaning<select id="o-lang"><option value="en">English</option><option value="ur">Urdu</option><option value="both">English and Urdu</option><option value="no">Arabic only</option></select></label><label>Arabic size<select id="o-size"><option value="24">Small</option><option value="30">Medium</option><option value="38">Large</option><option value="48">Very large</option></select></label><label>Go to surah<select id="o-sura"><option value="">Choose</option>${surahs.map(x=>`<option value="${x.page}">${x.n}. ${esc(x.en)}</option>`).join('')}</select></label><label>Go to page<input id="o-page" type="number" inputmode="numeric" min="1" max="604" value="${p}"></label></div>
+  ${ayas(g.v)}
+  <div id="foot" class="row"><button data-a="go" data-p="${p-1}" ${p>1?'':'disabled'}>Previous page</button>${isNext?`<button class="main" data-a="read" ${ready?'':'disabled'}>${ready?`Mark page ${p} as read`:'Loading your place…'}</button>`:''}<button data-a="go" data-p="${p+1}" ${p<604?'':'disabled'}>Next page</button></div>
+  <p class="soft" style="font-size:14px;margin-top:18px">Arabic text and meanings from the Noble Quran Encyclopedia (quranenc.com), through the quran-json project, CC BY 4.0.</p>`;
+  $('o-lang').value=o.lang;$('o-size').value=s}
+
+function vProgress(){const t=today(),fd=firstDay(),pl=plan();let run=0;for(let d=score(t).of&&score(t).n===score(t).of?t:plus(t,-1);d>=fd;d=plus(d,-1)){const s=score(d);if(!s.of||s.n<s.of)break;run++}
+  let dh=0;for(const id in S)if(id.startsWith('day-'))for(const k in S[id].e)if(k.startsWith('tas-'))dh+=S[id].e[k][0]||0;
+  const[y,m]=month.split('-').map(Number),n=new Date(y,m,0).getDate(),off=(new Date(y,m-1,1).getDay()+6)%7;let c='';
+  for(let i=1;i<=n;i++){const d=month+'-'+pad(i),out=d>t||d<fd,s=score(d),p=out||!s.of?0:s.n/s.of;c+=`<button data-a="open" data-d="${d}" ${out?'disabled':''} class="${p===1?'full':''} ${d===t?'now':''}" ${p>0&&p<1?`style="background:linear-gradient(to top,color-mix(in srgb,var(--key) 45%,var(--bg)) ${p*100}%,var(--pale) ${p*100}%)"`:''} aria-label="${fmt(d,long)}, ${s.n} of ${s.of}">${i}</button>`}
+  const days=[...Array(30)].map((_,i)=>plus(t,-i)).filter(d=>d>=fd),L=tasks(t).filter(x=>!x.on).map(x=>{const a=days.filter(d=>d>=x.from);return[x.name,a.filter(d=>get(d,x.id)).length,a.length]});
+  for(const[k,f]of[['tasbih',tasDone],['quran',d=>get(d,'quran')]])if(shown(k,t))L.push([AUTO[k],days.filter(f).length,days.length]);
+  $('v-progress').innerHTML=`<h2>Progress</h2><div class="stats"><div><b>${run}</b>full days in a row</div><div><b>${pl.next-1}</b>of 604 Quran pages${pl.khatm?`, ${pl.khatm} khatm`:''}</div><div><b>${num(dh)}</b>dhikr counted</div></div>
+  <div class="row"><h3>${fmt(month+'-01',{month:'long',year:'numeric'})}</h3><span class="push row"><button data-a="mon" data-n="-1" ${month<=fd.slice(0,7)?'disabled':''}>Earlier</button><button data-a="mon" data-n="1" ${month>=t.slice(0,7)?'disabled':''}>Later</button></span></div>
+  <div class="cal">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(x=>`<span class="soft">${x}</span>`).join('')}${'<span></span>'.repeat(off)}${c}</div><h3>Last 30 days</h3><div class="per">${L.map(([a,b,k])=>`<div><div><span>${esc(a)}</span><span>${b} of ${k} day${k===1?'':'s'}</span></div><div class="bar"><i style="width:${k?b/k*100:0}%"></i></div></div>`).join('')}</div><h3 style="margin-top:34px">Backup</h3><p class="soft" style="margin:6px 0 12px">Your data is only on this phone. Save a backup file sometimes, and use it to move to a new phone.</p><div class="row"><button data-a="backup">Save backup</button><button data-a="restore">Restore backup</button></div>`}
+
+const V={today:vToday,tasbih:vTasbih,quran:vQuran,progress:vProgress,read:vRead},sec=()=>tab.startsWith('read-')?'read':tab,valid=v=>v!=='read'&&(!!V[v]||!!(v?.startsWith('read-')&&RD[v.slice(5)]));
+function render(){head();for(const k in V)$('v-'+k).hidden=k!==sec();document.querySelectorAll('#tabs button').forEach(b=>b.dataset.v===(sec()==='read'?'today':tab)?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(!(lock&&tab==='tasbih'))V[sec()]()}
+function go(v){if(!valid(v))v='today';tab=v;edit=false;vp=rp=null;if(v!=='today')day=today();if(location.hash!=='#'+v)try{history[v.startsWith('read-')?'pushState':'replaceState'](null,'','#'+v)}catch{}render();scrollTo(0,0)}
+let tt=0;function toast(m,undo){clearTimeout(tt);const b=$('toast');b.replaceChildren(document.createTextNode(m));if(undo){const x=document.createElement('button');x.textContent='Undo';x.onclick=()=>{undo();b.hidden=true;render()};b.append(x)}b.hidden=false;tt=setTimeout(()=>b.hidden=true,undo?7000:3000)}
+const nid=p=>p+'-'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const addTasks=(names,once)=>{let o=Math.max(-1,...Object.values({...DEFT,...S}).filter(x=>x.kind==='task').map(x=>x.order));names.forEach(n=>put(nid('task'),{kind:'task',name:n.slice(0,160),order:++o,from:day,...(once?{on:day}:{})}));render()};
+const strip=({id,...x})=>x;
+function move(id,by){const L=id.startsWith('task')?tasks(day):queue(),i=L.findIndex(x=>x.id===id),j=i+by;if(!L[j])return;const o=L.map(x=>x.order);[L[i],L[j]]=[L[j],L[i]];const base=new Set(o).size===o.length?o:o.map((_,k)=>k);L.forEach((x,k)=>{if(x.order!==base[k])put(x.id,{...strip(x),order:base[k]})});render()}
+function syncTas(){const q=queue(),t=today();mark(t,'tasbih',q.length&&q.every(x=>get(t,x.id)>=x.target)?1:0)}
+const presets=()=>$('u-preset').innerHTML='<option value="">My own dua</option>'+DUAS.map((d,i)=>`<option value="${i}">${esc(d[0])}</option>`).join('');
+const fill=d=>{$('u-name').value=d[0];$('u-ar').value=d[1];$('u-mean').value=d[2];$('u-target').value=d[3]};
+const A={
+ backup:()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:K,data:S})],{type:'application/json'}));a.download='ibadah-backup-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)},
+ restore:()=>$('file').click(),
+ tab:b=>go(b.dataset.v),day:b=>{tab='today';day=b.dataset.d;edit=false;try{history.replaceState(null,'','#today')}catch{}render()},open:b=>{A.day(b);scrollTo(0,0)},
+ mode:()=>{edit=!edit;render()},close:b=>b.closest('dialog').close(),
+ tick:b=>{const id=b.dataset.id,on=get(day,id);if(id==='task-read-baqarah'&&day===today()&&(!on||plan('plan-baqarah').last===day))on?unreadP('plan-baqarah'):readP('plan-baqarah');else mark(day,id,on?0:1);render();document.querySelector(`[data-a=tick][data-id="${id}"]`)?.focus({preventScroll:true})},
+ add:()=>{ed=null;$('t-h').textContent='Add tasks';$('t-l').textContent='One task per line. You can paste your whole list.';$('t-text').value='';$('t-text').rows=7;$('t-daily').checked=true;$('t-when').hidden=false;$('d-task').showModal()},
+ five:()=>addTasks(['Fajr','Dhuhr','Asr','Maghrib','Isha']),adhkar:()=>addTasks(['Morning adhkar','Evening adhkar']),
+ up:b=>move(b.dataset.id,-1),down:b=>move(b.dataset.id,1),
+ edit:b=>{ed=b.dataset.id;if(ed.startsWith('task')){$('t-h').textContent='Rename task';$('t-l').textContent='Task name';$('t-text').value={...DEFT[ed],...S[ed]}.name;$('t-text').rows=2;$('t-when').hidden=true;$('d-task').showModal()}
+  else{const x=queue().find(x=>x.id===ed);$('u-h').textContent='Edit dua';$('u-pl').hidden=true;fill([x.name,x.ar,x.mean,x.target]);$('d-dua').showModal()}},
+ unhide:b=>{put('hide-'+b.dataset.k,{kind:'hide',end:''});render()},
+ remove:b=>{const id=b.dataset.id;if(id.startsWith('hide-')){put(id,{kind:'hide',end:day});render();return toast(AUTO[id.slice(5)]+' removed from the checklist.',()=>put(id,{kind:'hide',end:''}))}const old={...DEF[id],...DEFT[id],...S[id]};if(id.startsWith('task'))put(id,{...old,end:day});else{put(id,{...old,gone:true});syncTas()}render();toast(old.name+' deleted.',()=>{put(id,old);if(!id.startsWith('task'))syncTas()})},
+ adddua:()=>{ed=null;$('u-h').textContent='Add a dua';$('u-pl').hidden=false;$('u-preset').value='';fill(['','','',100]);$('d-dua').showModal()},
+ tap:count,pick:b=>{if(lock)return;cur=b.dataset.id;vTasbih();$('stage').scrollIntoView({block:'center'})},
+ minus:()=>{if(lock||!cur)return;const n=get(today(),cur);if(n){mark(today(),cur,n-1);syncTas();tasUpdate();head()}},
+ reset:()=>{if(lock||!cur)return;const id=cur,n=get(today(),id);if(!n)return;mark(today(),id,0);syncTas();render();toast('Count set back to 0.',()=>{mark(today(),id,n);syncTas()})},
+ read:()=>{const n=plan().next,k=readP('quran');vp=null;render();scrollTo(0,0);toast(k?'Quran complete. Alhamdulillah.':`Page ${n} marked as read.`)},
+ unread:()=>{unreadP('quran');vp=null;render()},
+ bread:()=>{const k=readP('plan-baqarah');rp=null;render();scrollTo(0,0);toast(k?'Surah Al-Baqarah complete. Alhamdulillah.':'Today’s Al-Baqarah page is done.')},
+ bunread:()=>{unreadP('plan-baqarah');rp=null;render()},bextra:()=>{rp=plan('plan-baqarah').next;render();scrollTo(0,0)},bgo:b=>{rp=+b.dataset.p;vRead().then(()=>scrollTo(0,0))},bback:()=>{rp=null;render()},
+ rdone:b=>{const id=b.dataset.id,n=get(today(),id)?0:1;mark(today(),id,n);if(n){go('today');toast('Marked as read for today.')}else render()},
+ jump:b=>$('pg-'+b.dataset.p).scrollIntoView({block:'start'}),
+ extra:()=>{vp=plan().next;render();scrollTo(0,0)},back:()=>{vp=null;render()},again:()=>render(),go:b=>{vp=+b.dataset.p;vQuran().then(()=>scrollTo(0,0))},
+ setpage:()=>{if(!ready)return;const old=S.quran||null,p=plan();put('quran',{...p,kind:'quran',next:vp});render();toast(`Your daily page is now ${vp}.`,()=>{put('quran',old||{...p,kind:'quran'});vp=null})},
+ mon:b=>{const[y,m]=month.split('-').map(Number);month=ds(new Date(y,m-1+ +b.dataset.n,1)).slice(0,7);vProgress()}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a](b)});
+document.addEventListener('change',e=>{const i=e.target.id,v=e.target.value;
+ if(/^[or]-(lang|size)$/.test(i)){opt[i.slice(2)]=i.endsWith('size')?+v:v;try{localStorage.setItem(K+'-opt',JSON.stringify(opt))}catch{}render()}
+ if((i==='o-sura'&&v)||(i==='o-page'&&+v>=1&&+v<=604)){vp=Math.floor(+v);vQuran()}
+ if(i==='u-preset'&&v!=='')fill(DUAS[v])});
+$('f-task').addEventListener('submit',e=>{e.preventDefault();const L=$('t-text').value.split('\n').map(x=>x.replace(/^\s*(?:\d+\s*[\].):-]+|[-•*])\s*/,'').trim()).filter(Boolean);if(!L.length)return $('t-text').focus();$('d-task').close();if(ed){put(ed,{...DEFT[ed],...S[ed],name:L.join(' ').slice(0,160)});render()}else addTasks(L,$('t-once').checked)});
+$('f-dua').addEventListener('submit',e=>{e.preventDefault();const x={kind:'tas',name:$('u-name').value.trim(),ar:$('u-ar').value.trim(),mean:$('u-mean').value.trim(),target:Math.max(1,Math.floor(+$('u-target').value))};if(!x.name)return;$('d-dua').close();
+ if(ed)put(ed,{...DEF[ed],...S[ed],...x});else put(nid('tas'),{...x,order:Math.max(-1,...queue().map(q=>q.order))+1});syncTas();render()});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(valid(h)&&h!==tab)go(h)});
+const roll=()=>{const t=today();if(t!==lastToday){if(day===lastToday)day=t;lastToday=t;cur=null;vp=rp=null;render()}};
+setInterval(roll,20000);document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(timer);flush()}else roll()});
+$('file').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const j=JSON.parse(await f.text());if(j.app!==K)throw 0;for(const[id,d]of Object.entries(j.data))if(/^[\w-]+$/.test(id)&&d&&['task','tas','day','quran','hide'].includes(d.kind))merge(id,d);pend.clear();local();render();toast('Backup restored.')}catch{toast('That file is not a backup from this app.')}});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{});
+presets();
+const ids=['t-text','t-once','u-name','u-ar','u-mean','u-target'],val=i=>i==='t-once'?$(i).checked:$(i).value;
+window.claude?.hot?.snapshot(()=>({tab,day,vp,ed,edit,cur,dlg:document.querySelector('dialog[open]')?.id||'',f:ids.map(val)}));
+const start=d=>{d=d||{};const h=location.hash.slice(1);tab=valid(d.tab)?d.tab:valid(h)?h:'today';if(d.day)day=d.day;vp=d.vp??null;ed=d.ed??null;edit=!!d.edit;cur=d.cur??null;
+ if(d.dlg&&$(d.dlg)){ids.forEach((i,k)=>i==='t-once'?$(i).checked=d.f[k]:$(i).value=d.f[k]);if(ed){$('t-when').hidden=$('u-pl').hidden=true;$('t-h').textContent='Rename task';$('u-h').textContent='Edit dua'}$(d.dlg).showModal()}
+ say('Opening your saved list…');render();connect()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
