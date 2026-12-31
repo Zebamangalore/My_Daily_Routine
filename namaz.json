@@ -1,0 +1,537 @@
+[
+{
+"st": "Before namaz",
+"id": "wudu",
+"name": "After wudu",
+"ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+"tr": "Ashhadu an la ilaha illallahu wahdahu la shareeka lah, wa ashhadu anna Muhammadan abduhu wa rasooluh",
+"mean": "I bear witness that there is no god but Allah alone, with no partner, and I bear witness that Muhammad is His servant and messenger.",
+"src": "Muslim 234"
+},
+{
+"st": "Before namaz",
+"id": "adhan",
+"name": "After the adhan",
+"ar": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلاَةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+"tr": "Allahumma rabba hadhihid da’watit tammah, was salatil qa’imah, ati Muhammadanil waseelata wal fadeelah, wab’athhu maqaman mahmoodanil ladhi wa’adtah",
+"mean": "O Allah, Lord of this perfect call and the prayer about to begin, give Muhammad the place of nearness and honour, and raise him to the praised station You promised him.",
+"src": "Bukhari 614"
+},
+{
+"st": "Before namaz",
+"id": "masjidin",
+"name": "When entering the masjid",
+"ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+"tr": "Allahummaf tah li abwaba rahmatik",
+"mean": "O Allah, open for me the doors of Your mercy.",
+"src": "Muslim 713"
+},
+{
+"st": "Starting namaz",
+"id": "takbir",
+"name": "Takbir. Make your intention in your heart first",
+"ar": "اللَّهُ أَكْبَرُ",
+"tr": "Allahu Akbar",
+"mean": "Allah is the Greatest.",
+"src": "Said when starting and when changing position"
+},
+{
+"st": "Starting namaz",
+"id": "sana",
+"name": "Sana",
+"ar": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلاَ إِلَهَ غَيْرُكَ",
+"tr": "Subhanakallahumma wa bihamdik, wa tabarakasmuk, wa ta’ala jadduk, wa la ilaha ghayruk",
+"mean": "Glory and praise be to You, O Allah. Blessed is Your name, high is Your majesty, and there is no god but You.",
+"src": "Abu Dawud 775",
+"m": "H"
+},
+{
+"st": "Starting namaz",
+"id": "wajjahtu",
+"name": "Opening dua, Wajjahtu",
+"ar": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَوَاتِ وَالأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ إِنَّ صَلاَتِي وَنُسُكِي وَمَحْيَاىَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ لاَ شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ",
+"tr": "Wajjahtu wajhiya lilladhi fataras samawati wal arda haneefan wa ma ana minal mushrikeen, inna salati wa nusuki wa mahyaya wa mamati lillahi rabbil alameen, la shareeka lahu wa bidhalika umirtu wa ana minal muslimeen",
+"mean": "I turn my face to the One who created the heavens and the earth, turning away from all else, and I am not one of those who give Him partners. My prayer, my worship, my life and my death are for Allah, Lord of the worlds. He has no partner. This I was commanded, and I am one of the Muslims.",
+"src": "Muslim 771",
+"m": "S"
+},
+{
+"st": "Starting namaz",
+"id": "taawwudh",
+"name": "Before reciting",
+"ar": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+"tr": "A’oodhu billahi minash shaytanir rajeem",
+"mean": "I seek refuge in Allah from Shaytan, the rejected.",
+"src": "Bukhari 6115"
+},
+{
+"st": "Starting namaz",
+"id": "fatiha",
+"name": "Surah Al-Fatihah, in every rakah. Say Ameen at the end",
+"ar": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ مَٰلِكِ يَوۡمِ ٱلدِّينِ إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ",
+"tr": "Bismillahir rahmanir raheem. Alhamdu lillahi rabbil alameen. Ar rahmanir raheem. Maliki yawmid deen. Iyyaka na’budu wa iyyaka nasta’een. Ihdinas siratal mustaqeem. Siratal ladheena an’amta alayhim, ghayril maghdoobi alayhim wa lad dalleen",
+"mean": "In the name of Allah, the Most Merciful, the Especially Merciful. All praise is for Allah, Lord of the worlds, the Most Merciful, the Especially Merciful, Master of the Day of Judgement. You alone we worship and You alone we ask for help. Guide us on the straight path, the path of those You have blessed, not of those who earned anger, nor of those who went astray.",
+"src": "Quran 1:1-7. After it, recite a surah in the first two rakahs"
+},
+{
+"st": "Ruku and standing up",
+"id": "ruku",
+"name": "In ruku",
+"ar": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+"tr": "Subhana rabbiyal azeem",
+"mean": "Glory be to my Lord, the Mighty.",
+"src": "Muslim 772",
+"x": 3
+},
+{
+"st": "Ruku and standing up",
+"id": "sami",
+"name": "When rising from ruku",
+"ar": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+"tr": "Sami’allahu liman hamidah",
+"mean": "Allah hears the one who praises Him.",
+"src": "Bukhari 789"
+},
+{
+"st": "Ruku and standing up",
+"id": "hamd",
+"name": "Standing after ruku",
+"ar": "رَبَّنَا وَلَكَ الْحَمْدُ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ",
+"tr": "Rabbana wa lakal hamd, hamdan katheeran tayyiban mubarakan feeh",
+"mean": "Our Lord, all praise is Yours, praise that is plentiful, pure and blessed.",
+"src": "Bukhari 799. The short form is “Rabbana wa lakal hamd”"
+},
+{
+"st": "Sujood and sitting",
+"id": "sujood",
+"name": "In sujood",
+"ar": "سُبْحَانَ رَبِّيَ الأَعْلَى",
+"tr": "Subhana rabbiyal a’la",
+"mean": "Glory be to my Lord, the Most High.",
+"src": "Muslim 772",
+"x": 3
+},
+{
+"st": "Sujood and sitting",
+"id": "suj2",
+"name": "Extra dua in sujood, for all sins",
+"ar": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ دِقَّهُ وَجِلَّهُ وَأَوَّلَهُ وَآخِرَهُ وَعَلاَنِيَتَهُ وَسِرَّهُ",
+"tr": "Allahummaghfir li dhanbi kullah, diqqahu wa jillah, wa awwalahu wa akhirah, wa alaniyatahu wa sirrah",
+"mean": "O Allah, forgive all my sins, the small and the great, the first and the last, the open and the secret.",
+"src": "Muslim 483"
+},
+{
+"st": "Sujood and sitting",
+"id": "suj3",
+"name": "Extra dua in ruku and sujood",
+"ar": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ اللَّهُمَّ اغْفِرْ لِي",
+"tr": "Subhanakallahumma rabbana wa bihamdik, Allahummaghfir li",
+"mean": "Glory and praise be to You, O Allah, our Lord. O Allah, forgive me.",
+"src": "Bukhari 794"
+},
+{
+"st": "Sujood and sitting",
+"id": "suj4",
+"name": "Praise in ruku and sujood",
+"ar": "سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلاَئِكَةِ وَالرُّوحِ",
+"tr": "Subboohun quddoosun rabbul mala’ikati war rooh",
+"mean": "Most Glorious, Most Holy, Lord of the angels and the Spirit.",
+"src": "Muslim 487"
+},
+{
+"st": "Sujood and sitting",
+"id": "suj5",
+"name": "Extra dua in sujood, seeking His pleasure",
+"ar": "اللَّهُمَّ أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ وَأَعُوذُ بِكَ مِنْكَ لاَ أُحْصِي ثَنَاءً عَلَيْكَ أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
+"tr": "Allahumma a’oodhu biridaka min sakhatik, wa bimu’afatika min uqoobatik, wa a’oodhu bika mink, la uhsi thana’an alayk, anta kama athnayta ala nafsik",
+"mean": "O Allah, I seek refuge in Your pleasure from Your anger, in Your pardon from Your punishment, and in You from You. I cannot praise You enough. You are as You have praised Yourself.",
+"src": "Muslim 486"
+},
+{
+"st": "Sujood and sitting",
+"id": "jalsa",
+"name": "Sitting between the two sujood",
+"ar": "رَبِّ اغْفِرْ لِي رَبِّ اغْفِرْ لِي",
+"tr": "Rabbighfir li, rabbighfir li",
+"mean": "My Lord, forgive me. My Lord, forgive me.",
+"src": "Ibn Majah 897"
+},
+{
+"st": "Sujood and sitting",
+"id": "jalsa2",
+"name": "Sitting between the two sujood, longer",
+"ar": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَاجْبُرْنِي وَعَافِنِي وَارْزُقْنِي وَارْفَعْنِي",
+"tr": "Allahummaghfir li, warhamni, wahdini, wajburni, wa afini, warzuqni, warfa’ni",
+"mean": "O Allah, forgive me, have mercy on me, guide me, make up for my shortcomings, give me health and safety, provide for me, and raise me in rank.",
+"src": "Hisn al-Muslim 49, joined from Abu Dawud 850, Tirmidhi 284 and Ibn Majah 898"
+},
+{
+"st": "Last sitting",
+"id": "tashahhud",
+"name": "Attahiyat",
+"ar": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+"tr": "Attahiyyatu lillahi was salawatu wat tayyibat, assalamu alayka ayyuhan nabiyyu wa rahmatullahi wa barakatuh, assalamu alayna wa ala ibadillahis saliheen, ash-hadu an la ilaha illallah, wa ash-hadu anna Muhammadan abduhu wa rasooluh",
+"mean": "All greetings, prayers and good things are for Allah. Peace be upon you, O Prophet, and Allah’s mercy and blessings. Peace be upon us and upon Allah’s righteous servants. I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and messenger.",
+"src": "Bukhari 831. Also read in the first sitting",
+"m": "H"
+},
+{
+"st": "Last sitting",
+"id": "tashahhud2",
+"name": "Attahiyat",
+"ar": "التَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ لِلَّهِ السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+"tr": "Attahiyyatul mubarakatus salawatut tayyibatu lillah, assalamu alayka ayyuhan nabiyyu wa rahmatullahi wa barakatuh, assalamu alayna wa ala ibadillahis saliheen, ash-hadu an la ilaha illallah, wa ash-hadu anna Muhammadan rasoolullah",
+"mean": "All blessed greetings and good prayers are for Allah. Peace be upon you, O Prophet, and Allah’s mercy and blessings. Peace be upon us and upon Allah’s righteous servants. I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah.",
+"src": "Muslim 403. Also read in the first sitting",
+"m": "S"
+},
+{
+"st": "Last sitting",
+"id": "durood",
+"name": "Durood-e-Ibrahim",
+"ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+"tr": "Allahumma salli ala Muhammadin wa ala ali Muhammad, kama sallayta ala Ibraheema wa ala ali Ibraheem, innaka hameedun majeed. Allahumma barik ala Muhammadin wa ala ali Muhammad, kama barakta ala Ibraheema wa ala ali Ibraheem, innaka hameedun majeed",
+"mean": "O Allah, send Your blessing on Muhammad and the family of Muhammad, as You did on Ibrahim and the family of Ibrahim. You are Praiseworthy, Glorious. O Allah, give abundance to Muhammad and the family of Muhammad, as You did to Ibrahim and the family of Ibrahim. You are Praiseworthy, Glorious.",
+"src": "Bukhari 3370"
+},
+{
+"st": "Last sitting",
+"id": "zalamtu",
+"name": "Dua after durood",
+"ar": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+"tr": "Allahumma inni zalamtu nafsi zulman katheeran wa la yaghfirudh dhunooba illa ant, faghfir li maghfiratan min indika warhamni, innaka antal ghafoorur raheem",
+"mean": "O Allah, I have wronged myself greatly, and no one forgives sins but You. Grant me forgiveness from Yourself and have mercy on me. You are the Forgiving, the Merciful.",
+"src": "Bukhari 834"
+},
+{
+"st": "Last sitting",
+"id": "four",
+"name": "Before salam, protection from the grave and Dajjal",
+"ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ وَمِنْ عَذَابِ الْقَبْرِ وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+"tr": "Allahumma inni a’oodhu bika min adhabi jahannam, wa min adhabil qabr, wa min fitnatil mahya wal mamat, wa min sharri fitnatil maseehid dajjal",
+"mean": "O Allah, I seek refuge in You from the punishment of Hell, the punishment of the grave, the trials of life and death, and the evil of the trial of Dajjal.",
+"src": "Muslim 588"
+},
+{
+"st": "Last sitting",
+"id": "both",
+"name": "Rabbana atina, before salam",
+"ar": "رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ",
+"tr": "Rabbana atina fid dunya hasanah, wa fil akhirati hasanah, wa qina adhaban naar",
+"mean": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+"src": "Quran 2:201"
+},
+{
+"st": "Last sitting",
+"id": "muqeem",
+"name": "For namaz, children and parents, before salam",
+"ar": "رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ",
+"tr": "Rabbij’alni muqeemas salati wa min dhurriyyati, rabbana wa taqabbal du’a. Rabbanagh firli wa liwalidayya wa lil mu’mineena yawma yaqoomul hisab",
+"mean": "My Lord, make me one who keeps up the prayer, and my children too. Our Lord, accept my prayer. Our Lord, forgive me, my parents and the believers on the Day the account is held.",
+"src": "Quran 14:40-41"
+},
+{
+"st": "Last sitting",
+"id": "parents",
+"name": "For parents, before salam",
+"ar": "رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا",
+"tr": "Rabbir hamhuma kama rabbayani sagheera",
+"mean": "My Lord, have mercy on them both, as they raised me when I was small.",
+"src": "Quran 17:24"
+},
+{
+"st": "Last sitting",
+"id": "salam",
+"name": "Salam, to the right and then the left",
+"ar": "السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+"tr": "Assalamu alaykum wa rahmatullah",
+"mean": "Peace be upon you, and Allah’s mercy.",
+"src": "Abu Dawud 996"
+},
+{
+"st": "After namaz",
+"id": "istigh",
+"name": "Straight after salam",
+"ar": "أَسْتَغْفِرُ اللَّهَ",
+"tr": "Astaghfirullah",
+"mean": "I ask Allah for forgiveness.",
+"src": "Muslim 591",
+"x": 3
+},
+{
+"st": "After namaz",
+"id": "antas",
+"name": "After that",
+"ar": "اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ تَبَارَكْتَ ذَا الْجَلاَلِ وَالإِكْرَامِ",
+"tr": "Allahumma antas salam wa minkas salam, tabarakta dhal jalali wal ikram",
+"mean": "O Allah, You are Peace and from You is peace. Blessed are You, Lord of majesty and honour.",
+"src": "Muslim 591"
+},
+{
+"st": "After namaz",
+"id": "kursi",
+"name": "Ayatul Kursi",
+"ar": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ",
+"tr": "Allahu la ilaha illa huwal hayyul qayyoom, la ta’khudhuhu sinatun wa la nawm, lahu ma fis samawati wa ma fil ard, man dhal ladhi yashfa’u indahu illa bi idhnih, ya’lamu ma bayna aydeehim wa ma khalfahum, wa la yuheetoona bishay’in min ilmihi illa bima sha’, wasi’a kursiyyuhus samawati wal ard, wa la ya’ooduhu hifzuhuma, wa huwal aliyyul azeem",
+"mean": "Allah, there is no god but Him, the Ever-Living, the Sustainer. Neither drowsiness nor sleep takes Him. All that is in the heavens and the earth is His. Who can plead with Him except by His permission? He knows what is before them and behind them, and they grasp nothing of His knowledge except what He wills. His Kursi covers the heavens and the earth, and keeping them does not tire Him. He is the Most High, the Mighty.",
+"src": "Quran 2:255"
+},
+{
+"st": "After namaz",
+"id": "amana",
+"name": "Amanar Rasul, last two ayahs of Al-Baqarah",
+"ar": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَـٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+"tr": "Amanar rasoolu bima unzila ilayhi mir rabbihi wal mu’minoon, kullun amana billahi wa mala’ikatihi wa kutubihi wa rusulih, la nufarriqu bayna ahadin mir rusulih, wa qaloo sami’na wa ata’na, ghufranaka rabbana wa ilaykal maseer. La yukallifullahu nafsan illa wus’aha, laha ma kasabat wa alayha maktasabat, rabbana la tu’akhidhna in naseena aw akhta’na, rabbana wa la tahmil alayna isran kama hamaltahu alal ladheena min qablina, rabbana wa la tuhammilna ma la taqata lana bih, wa’fu anna waghfir lana warhamna, anta mawlana fansurna alal qawmil kafireen",
+"mean": "The Messenger believes in what was sent down to him from his Lord, and so do the believers. They all believe in Allah, His angels, His books and His messengers. They say, “We make no difference between any of His messengers.” They say, “We hear and we obey. We ask Your forgiveness, our Lord, and to You is the return.” Allah does not burden anyone with more than they can bear. Each person gains the good they do and suffers the evil they do. Our Lord, do not hold us to account if we forget or make a mistake. Our Lord, do not place on us a burden like the one You placed on those before us. Our Lord, do not make us carry what we have no strength for. Pardon us, forgive us and have mercy on us. You are our Protector, so help us against the disbelieving people.",
+"src": "Quran 2:285-286"
+},
+{
+"st": "After namaz",
+"id": "tasbih",
+"name": "Tasbih: SubhanAllah 33, Alhamdulillah 33, Allahu Akbar 33, then this once",
+"ar": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ",
+"tr": "La ilaha illallahu wahdahu la shareeka lah, lahul mulku wa lahul hamdu wa huwa ala kulli shay’in qadeer",
+"mean": "There is no god but Allah alone, with no partner. His is the kingdom and His is the praise, and He has power over all things.",
+"src": "Muslim 597"
+},
+{
+"st": "After namaz",
+"id": "ainni",
+"name": "To worship well",
+"ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+"tr": "Allahumma a’inni ala dhikrika wa shukrika wa husni ibadatik",
+"mean": "O Allah, help me to remember You, thank You and worship You well.",
+"src": "Abu Dawud 1522"
+},
+{
+"st": "Witr and qunoot",
+"id": "qunoot",
+"name": "Dua-e-Qunoot in witr",
+"ar": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ وَنُثْنِي عَلَيْكَ الْخَيْرَ وَنَشْكُرُكَ وَلَا نَكْفُرُكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ وَإِلَيْكَ نَسْعَى وَنَحْفِدُ وَنَرْجُو رَحْمَتَكَ وَنَخْشَى عَذَابَكَ إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
+"tr": "Allahumma inna nasta’eenuka wa nastaghfiruk, wa nu’minu bika wa natawakkalu alayk, wa nuthni alaykal khayr, wa nashkuruka wa la nakfuruk, wa nakhla’u wa natruku man yafjuruk. Allahumma iyyaka na’budu wa laka nusalli wa nasjud, wa ilayka nas’a wa nahfid, wa narjoo rahmatak, wa nakhsha adhabak, inna adhabaka bil kuffari mulhiq",
+"mean": "O Allah, we ask for Your help and Your forgiveness. We believe in You and rely on You. We praise You for all good, we thank You and are not ungrateful to You, and we leave and turn away from those who disobey You. O Allah, You alone we worship. To You we pray and prostrate, and toward You we hurry. We hope for Your mercy and fear Your punishment. Your punishment will surely reach the disbelievers.",
+"src": "Reported from Umar and Ibn Mas’ud. Books differ slightly in wording",
+"m": "H"
+},
+{
+"st": "Witr and qunoot",
+"id": "qunoot2",
+"name": "Dua-e-Qunoot, Allahummahdini. Shafi’is read it in Fajr too",
+"ar": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ وَعَافِنِي فِيمَنْ عَافَيْتَ وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ وَبَارِكْ لِي فِيمَا أَعْطَيْتَ وَقِنِي شَرَّ مَا قَضَيْتَ إِنَّكَ تَقْضِي وَلاَ يُقْضَى عَلَيْكَ وَإِنَّهُ لاَ يَذِلُّ مَنْ وَالَيْتَ وَلاَ يَعِزُّ مَنْ عَادَيْتَ تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+"tr": "Allahummahdini feeman hadayt, wa afini feeman afayt, wa tawallani feeman tawallayt, wa barik li feema a’tayt, wa qini sharra ma qadayt, innaka taqdi wa la yuqda alayk, wa innahu la yadhillu man walayt, wa la ya’izzu man adayt, tabarakta rabbana wa ta’alayt",
+"mean": "O Allah, guide me among those You have guided, give me safety among those You have given safety, and care for me among those You care for. Bless me in what You have given, and protect me from the evil of what You have decreed. You decide and no one decides over You. Whoever You support is never humiliated, and whoever You oppose is never honoured. Blessed are You, our Lord, and Most High.",
+"src": "Abu Dawud 1425",
+"m": "S"
+},
+{
+"st": "Witr and qunoot",
+"id": "quddus",
+"name": "After witr",
+"ar": "سُبْحَانَ الْمَلِكِ الْقُدُّوسِ",
+"tr": "Subhanal malikil quddoos",
+"mean": "Glory be to the King, the Most Holy.",
+"src": "Abu Dawud 1430",
+"x": 3
+},
+{
+"st": "Special prayers",
+"id": "tilawah",
+"name": "Sujood for reciting an ayah of sajdah",
+"ar": "سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ بِحَوْلِهِ وَقُوَّتِهِ",
+"tr": "Sajada wajhiya lilladhi khalaqahu wa shaqqa sam’ahu wa basarahu bihawlihi wa quwwatih",
+"mean": "My face has bowed to the One who created it and gave it hearing and sight by His power and strength.",
+"src": "Tirmidhi 580"
+},
+{
+"st": "Special prayers",
+"id": "istikhara",
+"name": "Istikhara, after 2 rakahs, when making a choice",
+"ar": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ فَإِنَّكَ تَقْدِرُ وَلاَ أَقْدِرُ وَتَعْلَمُ وَلاَ أَعْلَمُ وَأَنْتَ عَلاَّمُ الْغُيُوبِ اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ وَاقْدُرْ لِي الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ",
+"tr": "Allahumma inni astakheeruka bi’ilmik, wa astaqdiruka biqudratik, wa as’aluka min fadlikal azeem, fa innaka taqdiru wa la aqdir, wa ta’lamu wa la a’lam, wa anta allamul ghuyoob. Allahumma in kunta ta’lamu anna hadhal amra khayrun li fi deeni wa ma’ashi wa aqibati amri faqdurhu li wa yassirhu li thumma barik li feeh. Wa in kunta ta’lamu anna hadhal amra sharrun li fi deeni wa ma’ashi wa aqibati amri fasrifhu anni wasrifni anh, waqdur liyal khayra haythu kana thumma ardini bih",
+"mean": "O Allah, I ask You to choose for me by Your knowledge, to give me ability by Your power, and I ask You for Your great bounty. You are able and I am not. You know and I do not. You know all that is hidden. O Allah, if You know this matter is good for me in my religion, my life and its outcome, then decree it for me, make it easy and bless it. If You know this matter is bad for me in my religion, my life and its outcome, then turn it away from me and turn me away from it. Decree what is good for me wherever it is, and make me pleased with it.",
+"src": "Bukhari 1166. Think of your matter when saying “hadhal amr”"
+},
+{
+"st": "Special prayers",
+"id": "janazah",
+"name": "Janazah, after the third takbir",
+"ar": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلاَمِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ",
+"tr": "Allahummaghfir lihayyina wa mayyitina, wa shahidina wa gha’ibina, wa sagheerina wa kabeerina, wa dhakarina wa unthana. Allahumma man ahyaytahu minna fa ahyihi alal islam, wa man tawaffaytahu minna fatawaffahu alal eeman",
+"mean": "O Allah, forgive our living and our dead, those present and those absent, our young and our old, our men and our women. O Allah, whoever You keep alive among us, keep him alive in Islam, and whoever You cause to die among us, let him die in faith.",
+"src": "Ibn Majah 1498"
+},
+{
+"st": "Short surahs",
+"id": "ikhlas",
+"name": "Surah Al-Ikhlas",
+"ar": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+"tr": "Qul huwallahu ahad. Allahus samad. Lam yalid wa lam yoolad. Wa lam yakul lahu kufuwan ahad",
+"mean": "Say: He is Allah, the One. Allah, on whom all depend. He has no child and was not born, and there is no one like Him.",
+"src": "Quran 112"
+},
+{
+"st": "Short surahs",
+"id": "falaq",
+"name": "Surah Al-Falaq",
+"ar": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+"tr": "Qul a’oodhu birabbil falaq. Min sharri ma khalaq. Wa min sharri ghasiqin idha waqab. Wa min sharrin naffathati fil uqad. Wa min sharri hasidin idha hasad",
+"mean": "Say: I seek refuge in the Lord of daybreak, from the evil of what He created, from the evil of the dark night when it settles, from the evil of those who blow on knots, and from the evil of an envier when he envies.",
+"src": "Quran 113"
+},
+{
+"st": "Short surahs",
+"id": "nas",
+"name": "Surah An-Nas",
+"ar": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ مَلِكِ ٱلنَّاسِ إِلَٰهِ ٱلنَّاسِ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+"tr": "Qul a’oodhu birabbin nas. Malikin nas. Ilahin nas. Min sharril waswasil khannas. Alladhi yuwaswisu fi sudoorin nas. Minal jinnati wan nas",
+"mean": "Say: I seek refuge in the Lord of people, the King of people, the God of people, from the evil of the whisperer who slips away, who whispers in the hearts of people, from among jinn and people.",
+"src": "Quran 114"
+},
+{
+"st": "Short surahs",
+"id": "kawthar",
+"name": "Surah Al-Kawthar",
+"ar": "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ",
+"tr": "Inna a’taynakal kawthar. Fasalli lirabbika wanhar. Inna shani’aka huwal abtar",
+"mean": "We have given you Al-Kawthar, so pray to your Lord and sacrifice. The one who hates you is the one cut off.",
+"src": "Quran 108"
+},
+{
+"st": "Short surahs",
+"id": "asr",
+"name": "Surah Al-Asr",
+"ar": "وَٱلۡعَصۡرِ إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ",
+"tr": "Wal asr. Innal insana lafi khusr. Illal ladheena amanoo wa amilus salihati wa tawasaw bil haqqi wa tawasaw bis sabr",
+"mean": "By time, mankind is in loss, except those who believe, do good deeds, and encourage each other to truth and to patience.",
+"src": "Quran 103"
+},
+{
+"st": "Ayahs about namaz",
+"id": "a45",
+"name": "Namaz keeps away from wrong",
+"ar": "وَأَقِمِ ٱلصَّلَوٰةَۖ إِنَّ ٱلصَّلَوٰةَ تَنۡهَىٰ عَنِ ٱلۡفَحۡشَآءِ وَٱلۡمُنكَرِۗ",
+"tr": "Wa aqimis salah, innas salata tanha anil fahsha’i wal munkar",
+"mean": "Keep up the prayer. Prayer keeps one away from shameful and wrong deeds.",
+"src": "Quran 29:45"
+},
+{
+"st": "Ayahs about namaz",
+"id": "a103",
+"name": "Namaz has fixed times",
+"ar": "إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا",
+"tr": "Innas salata kanat alal mu’mineena kitaban mawqoota",
+"mean": "Prayer is a duty on the believers at fixed times.",
+"src": "Quran 4:103"
+},
+{
+"st": "Ayahs about namaz",
+"id": "a14",
+"name": "Pray to remember Allah",
+"ar": "إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ",
+"tr": "Innani anallahu la ilaha illa ana fa’budni wa aqimis salata lidhikri",
+"mean": "I am Allah. There is no god but Me, so worship Me and keep up the prayer to remember Me.",
+"src": "Quran 20:14"
+},
+{
+"st": "Ayahs about namaz",
+"id": "a153",
+"name": "Help through patience and namaz",
+"ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+"tr": "Ya ayyuhal ladheena amanus ta’eenoo bis sabri was salah, innallaha ma’as sabireen",
+"mean": "O you who believe, ask for help through patience and prayer. Allah is with the patient.",
+"src": "Quran 2:153"
+},
+{
+"st": "Ayahs about namaz",
+"id": "salah",
+"name": "To keep up salah, for you and your children",
+"ar": "رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ",
+"tr": "Rabbij’alni muqeemas salati wa min dhurriyyati, rabbana wa taqabbal du’a",
+"mean": "My Lord, make me one who keeps up the prayer, and my children too. Our Lord, accept my prayer.",
+"src": "Quran 14:40"
+},
+{
+"st": "Ramzan and tarawih",
+"id": "moon",
+"name": "When you see the new moon",
+"ar": "اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْيُمْنِ وَالإِيمَانِ وَالسَّلاَمَةِ وَالإِسْلاَمِ رَبِّي وَرَبُّكَ اللَّهُ",
+"tr": "Allahumma ahillahu alayna bil yumni wal eeman, was salamati wal islam, rabbi wa rabbukallah",
+"mean": "O Allah, bring this moon over us with blessing and faith, safety and Islam. My Lord and your Lord is Allah.",
+"src": "Musnad Ahmad 1397"
+},
+{
+"st": "Ramzan and tarawih",
+"id": "iftar",
+"name": "When breaking the fast",
+"ar": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ",
+"tr": "Dhahabaz zama’u wabtallatil urooqu wa thabatal ajru in sha Allah",
+"mean": "The thirst has gone, the veins are wet, and the reward is certain, if Allah wills.",
+"src": "Abu Dawud 2357"
+},
+{
+"st": "Ramzan and tarawih",
+"id": "rpray",
+"name": "After every prayer in Ramzan",
+"ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ أَسْتَغْفِرُ اللَّهَ نَسْأَلُكَ الْجَنَّةَ وَنَعُوذُ بِكَ مِنَ النَّارِ",
+"tr": "Ash-hadu an la ilaha illallah, astaghfirullah, nas’alukal jannata wa na’oodhu bika minan nar",
+"mean": "I bear witness that there is no god but Allah. I ask Allah for forgiveness. We ask You for Jannah, and we seek refuge in You from the Fire.",
+"src": "A common practice, not a fixed sunnah for Ramzan",
+"x": 3
+},
+{
+"st": "Ramzan and tarawih",
+"id": "tw2",
+"name": "Tarawih, after every 2 rakahs",
+"ar": "أَسْتَغْفِرُ اللَّهَ",
+"tr": "Astaghfirullah",
+"mean": "I ask Allah for forgiveness.",
+"src": "Muslim 591, said after any salam. No special dua is set for every 2 rakahs, and masjids differ",
+"x": 3
+},
+{
+"st": "Ramzan and tarawih",
+"id": "tw2b",
+"name": "Tarawih, durood between rakahs",
+"ar": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ",
+"tr": "Allahumma salli wa sallim ala sayyidina Muhammadin wa ala ali sayyidina Muhammad",
+"mean": "O Allah, send blessings and peace upon our master Muhammad and the family of our master Muhammad.",
+"src": "A common practice. Any durood can be read"
+},
+{
+"st": "Ramzan and tarawih",
+"id": "tw4",
+"name": "Tarawih, after every 4 rakahs. Tasbih of tarawih",
+"ar": "سُبْحَانَ ذِي الْمُلْكِ وَالْمَلَكُوتِ سُبْحَانَ ذِي الْعِزَّةِ وَالْعَظَمَةِ وَالْهَيْبَةِ وَالْقُدْرَةِ وَالْكِبْرِيَاءِ وَالْجَبَرُوتِ سُبْحَانَ الْمَلِكِ الْحَيِّ الَّذِي لَا يَنَامُ وَلَا يَمُوتُ سُبُّوحٌ قُدُّوسٌ رَبُّنَا وَرَبُّ الْمَلَائِكَةِ وَالرُّوحِ لَا إِلَهَ إِلَّا اللَّهُ نَسْتَغْفِرُ اللَّهَ نَسْأَلُكَ الْجَنَّةَ وَنَعُوذُ بِكَ مِنَ النَّارِ",
+"tr": "Subhana dhil mulki wal malakoot, subhana dhil izzati wal azamati wal haybati wal qudrati wal kibriya’i wal jabaroot, subhanal malikil hayyil ladhi la yanamu wa la yamoot, subboohun quddoosun rabbuna wa rabbul mala’ikati war rooh, la ilaha illallahu nastaghfirullah, nas’alukal jannata wa na’oodhu bika minan nar",
+"mean": "Glory be to the Owner of the kingdom, seen and unseen. Glory be to the Owner of might, greatness, awe, power, majesty and rule. Glory be to the King, the Ever-Living, who does not sleep and does not die. Most Glorious, Most Holy, our Lord and Lord of the angels and the Spirit. There is no god but Allah. We ask Allah for forgiveness. We ask You for Jannah, and we seek refuge in You from the Fire.",
+"src": "Traditional. Mentioned in the Hanafi book Radd al-Muhtar, not in hadith. Wording differs a little between places",
+"x": 3
+},
+{
+"st": "Ramzan and tarawih",
+"id": "tw4b",
+"name": "Another ending many people read",
+"ar": "اللَّهُمَّ أَجِرْنَا مِنَ النَّارِ يَا مُجِيرُ يَا مُجِيرُ يَا مُجِيرُ",
+"tr": "Allahumma ajirna minan nar, ya Mujeeru, ya Mujeeru, ya Mujeer",
+"mean": "O Allah, save us from the Fire. O Protector, O Protector, O Protector.",
+"src": "Traditional"
+},
+{
+"st": "Ramzan and tarawih",
+"id": "tw4c",
+"name": "A shorter tasbih for the break",
+"ar": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ",
+"tr": "Subhanallah, walhamdu lillah, wa la ilaha illallah, wallahu akbar",
+"mean": "Glory be to Allah, all praise is for Allah, there is no god but Allah, and Allah is the Greatest.",
+"src": "Muslim 2695. You can also read Quran, durood, or sit quietly"
+},
+{
+"st": "Ramzan and tarawih",
+"id": "qadr",
+"name": "For Laylatul Qadr, in the last ten nights",
+"ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+"tr": "Allahumma innaka afuwwun tuhibbul afwa fa’fu anni",
+"mean": "O Allah, You are forgiving and You love to forgive, so forgive me.",
+"src": "Ibn Majah 3850"
+}
+]

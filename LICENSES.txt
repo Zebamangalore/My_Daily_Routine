@@ -1,5 +1,7 @@
 Quran text and meanings: quran-json, CC BY 4.0 (from quranenc.com)
 Hizbul Bahr: hizb-ul-bahr-json, CC BY 4.0, spelling corrected
+Names of the Prophet: @dua-reader/names-of-prophet-muhammad-data, CC BY 4.0, split into single names
+PDF viewer: pdf.js by Mozilla, Apache License 2.0
 
 LICENSE-amiri-quran.txt
 Copyright 2010-2022 The Amiri Quran Project Authors (https://github.com/aliftype/amiri).
